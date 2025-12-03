@@ -145,9 +145,9 @@ Technical analysis including:
 ## 📧 Contact
 
 For questions or collaboration opportunities:
-- GitHub: [Your GitHub Profile]
-- LinkedIn: [Your LinkedIn Profile]
-- Email: [Your Email]
+- GitHub: https://github.com/VETERAN1945
+- LinkedIn: https://www.linkedin.com/in/maximum-badula-0a60b7271/
+- Email: max234189@gmail.com
 
 ---
 
